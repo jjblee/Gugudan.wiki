@@ -17,3 +17,11 @@ int first=Integer.parseInt(splitedValue[0]);
 int second=Integer.parseInt(splitedValue[1]);
 ```
 
+## 배열
+```
+int[] array1 = new int[4]; //배열 생성
+array1[0] = 1; //배열에 값 저장
+array1[1] = 2;
+
+int[] array2 = new int[]{1,2,3,4,5}; //선언과 동시에 초기화하는 방법
+```
