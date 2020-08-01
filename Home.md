@@ -1,3 +1,6 @@
+## 단축키
+* Sysout+ctrl+space = 프린트문 자동 완성
+
 ## 스캐너
 ```
 import java.util.Scanner;
