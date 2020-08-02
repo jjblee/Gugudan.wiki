@@ -38,3 +38,14 @@ int[] array2 = new int[]{1,2,3,4,5}; //선언과 동시에 초기화하는 방�
 모든 해당 클래스는 같은 메모리를 공유합니다.  
 특정한 인스턴스에 종속되지 않습니다.  
 인스턴스를 만들지 않고 사용 가능합니다.
+
+## HashMap
+```
+import java.util.HashMap;
+HashMap<Integer, String> mapp=new HashMap<Integer,String>();
+mapp.put(1, "정빈");
+System.out.println(map2.size());
+System.out.println(map2.values());
+System.out.println(map2.get(1));
+map2.clear(); //전부 지우기
+```
