@@ -1,5 +1,5 @@
 ## 단축키
-* Sysout+ctrl+space = 프린트문 자동 완성
+* sout+tab = 프린트문 자동 완성
 
 ## 스캐너
 ```
@@ -28,6 +28,19 @@ array1[1] = 2;
 
 int[] array2 = new int[]{1,2,3,4,5}; //선언과 동시에 초기화하는 방법
 ```
+
+##최소/최대값 찾는 알고리즘
+```
+int[] nums={23,-43,-32,23,43};
+        **int max=Integer.MIN_VALUE, min=Integer.MAX_VALUE;**
+        System.out.println(max);
+        for(int el:nums){
+            if(el>max){
+                max=el;
+            }
+        }
+```
+
 
 ## static
 * static 메소드는 객체를 생성할 필요 없음
