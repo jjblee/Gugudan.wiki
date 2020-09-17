@@ -29,7 +29,7 @@ array1[1] = 2;
 int[] array2 = new int[]{1,2,3,4,5}; //선언과 동시에 초기화하는 방법
 ```
 
-##최소/최대값 찾는 알고리즘
+## 최소/최대값 찾는 알고리즘
 ```
 int[] nums={23,-43,-32,23,43};
         **int max=Integer.MIN_VALUE, min=Integer.MAX_VALUE;**
